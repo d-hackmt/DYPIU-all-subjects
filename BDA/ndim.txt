@@ -1,0 +1,303 @@
+Image files:  .jpg, .png, .gif, .bmp
+Audio files:  .mp3, .wav, .aac, .wma
+Video files:  .mp4, .avi, .wmv, .mov
+Text files:  .txt, .doc, .pdf, .csv
+Spreadsheet files:  .xlsx, .csv, .ods
+Database files:  .mdb, .accdb, .sql
+Machine learning files:  .arff, .csv, .libsvm, .pickle
+
+
+
+just names...
+
+1D:
+
+CSV
+TXT
+XML
+JSON
+INI
+LOG
+MP3
+WAV
+MIDI
+FLAC
+WMA
+OGG
+AAC
+BMP
+GIF
+PNG
+SVG
+JPG
+PDF
+HTML
+
+
+2D:
+
+TIFF
+PSD
+AI
+EPS
+CDR
+DWG
+DXF
+WMF
+EMF
+SVGZ
+PPT
+DOC
+XLS
+RTF
+TEX
+XPS
+ODT
+ODS
+ODP
+PPTX
+
+
+3D:
+
+OBJ
+STL
+VRML
+X3D
+COLLADA
+3DS
+BLEND
+FBX
+GLTF
+IGES
+STEP
+CATPART
+PRT
+IPT
+3DM
+WRL
+JT
+OBJF
+IFC
+PLY
+
+
+4D:
+
+HDF5
+CDF
+NetCDF
+GRIB
+FITS
+DICOM
+NRRD
+NIfTI
+XDMF
+VTK
+MRC
+TIFF Stack
+LSM
+CZI
+OME-TIFF
+IV
+BLOSC
+ZARR
+H5PART
+H5PY
+
+
+5D:
+
+Hyperstack
+SpimData
+ND2
+LIF
+KLIM
+Volumetric TIFF
+Zeiss CZI
+PBD
+ZISRAW
+HCS/HCA
+Leica LIF
+MIPAV
+Minc
+MGH/MGZ
+FIF
+GPM
+N5
+NRRD 5D
+OME-TIFF 5D
+PYRAMID OME-TIFF
+
+
+
+1D Data File extensions with some explanations..
+
+CSV (Comma Separated Values): A simple file format used to store tabular data in plain text format, with each row representing a single record and each column representing a field.
+
+TXT (Text): A plain text file format used for storing unformatted text data, such as logs, notes, and configuration files.
+
+JSON (JavaScript Object Notation): A lightweight file format used for storing and exchanging data between applications, commonly used for web APIs and data storage.
+
+XML (eXtensible Markup Language): A file format used for storing and exchanging structured data, commonly used for web APIs, configuration files, and data exchange between different systems.
+
+WAV (Waveform Audio File Format): A file format used for storing uncompressed audio data, commonly used for music production and sound editing.
+
+MIDI (Musical Instrument Digital Interface): A file format used for storing musical information, such as notes, pitch, and duration, commonly used for music production and performance.
+
+MP3 (MPEG Audio Layer III): A compressed audio file format that uses lossy compression to reduce file size, commonly used for music playback and distribution.
+
+PPT (PowerPoint Presentation): A file format used for creating and storing multimedia presentations, commonly used in business and education.
+
+PDF (Portable Document Format): A file format used for storing and sharing electronic documents, commonly used for e-books, forms, and manuals.
+
+HTML (Hypertext Markup Language): A file format used for creating and displaying web pages, commonly used in web development.
+
+CDF (Common Data Format): A file format used for storing and exchanging scientific data, commonly used in space physics and astrophysics.
+
+DAT (Data File): A generic file format used for storing a wide range of data.
+
+PDB (Protein Data Bank): A file format used for storing and exchanging protein structures, commonly used in bioinformatics and structural biology.
+
+
+
+
+2D Data File extensions ..
+
+
+JPEG (Joint Photographic Experts Group): A compressed image file format commonly used for photographs and digital images.
+
+PNG (Portable Network Graphics): A lossless image file format commonly used for graphics, icons, and logos.
+
+TIFF (Tagged Image File Format): A high-quality image file format commonly used in printing and publishing.
+
+BMP (Bitmap): A simple image file format commonly used for icons and graphics.
+
+GIF (Graphics Interchange Format): A compressed image file format commonly used for animations and simple graphics.
+
+DXF (Drawing Exchange Format): A file format used for storing and exchanging CAD (computer-aided design) drawings.
+
+EPS (Encapsulated PostScript): A file format used for storing and exchanging vector graphics, commonly used in graphic design and printing.
+
+SVG (Scalable Vector Graphics): A file format used for storing and exchanging vector graphics, commonly used in web design and mobile applications.
+
+PSD (Adobe Photoshop Document): A file format used for storing and exchanging layered image files, commonly used in graphic design and photo editing.
+
+AI (Adobe Illustrator): A file format used for storing and exchanging vector graphics, commonly used in graphic design and illustration.
+
+
+
+
+3D Data file Extensions ...
+
+
+STL (Stereolithography): A file format used for storing and exchanging 3D models, commonly used in 3D printing.
+
+OBJ (Wavefront OBJ): A file format used for storing and exchanging 3D models, commonly used in 3D animation and graphics.
+
+FBX (Filmbox): A file format used for storing and exchanging 3D models, commonly used in game development and 3D animation.
+
+3DS (3D Studio): A file format used for storing and exchanging 3D models, commonly used in game development and 3D animation.
+
+DAE (Collada): A file format used for storing and exchanging 3D models, commonly used in game development and 3D animation.
+
+PLY (Polygon File Format): A file format used for storing and exchanging 3D models, commonly used in computer graphics and 3D printing.
+
+X3D (Extensible 3D): A file format used for storing and exchanging 3D models, commonly used in web applications and virtual reality.
+
+IGES (Initial Graphics Exchange Specification): A file format used for storing and exchanging CAD (computer-aided design) data, commonly used in engineering and manufacturing.
+
+STEP (Standard for the Exchange of Product Data): A file format used for storing and exchanging CAD data, commonly used in engineering and manufacturing.
+
+VRML (Virtual Reality Modeling Language): A file format used for storing and exchanging 3D models, commonly used in web applications and virtual reality.
+
+
+4D Data File extensions ..
+
+
+HDF5 (Hierarchical Data Format 5): A file format used for storing and exchanging large and complex data sets, commonly used in scientific research and data analysis.
+
+NetCDF (Network Common Data Form): A file format used for storing and exchanging scientific data, commonly used in atmospheric and oceanic research.
+
+TIFF with Time Stamps: A variant of the TIFF image format that includes time stamps, commonly used in medical imaging and scientific research.
+
+GRIB (GRIdded Binary): A file format used for storing and exchanging meteorological and oceanographic data, commonly used in weather forecasting and climate research.
+
+DICOM (Digital Imaging and Communications in Medicine): A file format used for storing and exchanging medical images, commonly used in healthcare.
+
+CDF (Common Data Format): A file format used for storing and exchanging scientific data, commonly used in space physics and astrophysics.
+
+GeoTIFF (Geographic Tagged Image File Format): A variant of the TIFF image format that includes geographic information, commonly used in remote sensing and GIS (geographic information system).
+
+FITS (Flexible Image Transport System): A file format used for storing and exchanging astronomical data, commonly used in astrophysics.
+
+MRXS (Multiplexed Read eXtended Storage): A file format used for storing and exchanging microscopy images, commonly used in biomedical research.
+
+NRRD (Nearly Raw Raster Data): A file format used for storing and exchanging medical images and volume data, commonly used in medical imaging and research.
+
+
+
+
+5D Data File extensions ..
+
+
+
+OME-TIFF (Open Microscopy Environment TIFF): A file format used for storing and exchanging microscopy images and time-lapse data, commonly used in biomedical research.
+
+CZI (Carl Zeiss Image): A file format used for storing and exchanging microscopy images and time-lapse data, commonly used in biomedical research.
+
+LSM (Laser Scanning Microscopy): A file format used for storing and exchanging microscopy images and time-lapse data, commonly used in biomedical research.
+
+SpimData (Selective Plane Illumination Microscopy Data): A file format used for storing and exchanging 3D+time microscopy data, commonly used in neuroscience and developmental biology.
+
+BigTIFF: An extension of the TIFF image format that supports larger file sizes and 64-bit offsets, commonly used in remote sensing and GIS.
+
+NIfTI (Neuroimaging Informatics Technology Initiative): A file format used for storing and exchanging medical imaging data, commonly used in neuroscience research.
+
+H5 Part (HDF5 Particle): A file format used for storing and exchanging particle-based simulations, commonly used in physics and materials science.
+
+XDMF (eXtensible Data Model and Format): A file format used for storing and exchanging finite element simulations and other scientific data, commonly used in engineering and physics.
+
+MDNet (Molecular Dynamics Network): A file format used for storing and exchanging molecular dynamics simulations, commonly used in computational chemistry and biology.
+
+VTK (Visualization Toolkit): A file format used for storing and exchanging scientific data and visualization results, commonly used in scientific visualization and engineering.
+
+
+
+we can store data using .. 
+
+
+There are several options for storing 1D data and using it for analytics. Here are a few common ones:
+
+1] Relational databases: If you have structured data, you can store it in a relational database such as MySQL, PostgreSQL, or Oracle. This allows you to query and manipulate the data using SQL and perform analysis using tools like R or Python.
+
+2] NoSQL databases: If you have unstructured or semi-structured data, you may want to consider a NoSQL database like MongoDB or Cassandra. These databases are designed for handling large volumes of data and can be useful for real-time analytics.
+
+3] Data warehouses: If you have a lot of data that needs to be processed quickly, you can store it in a data warehouse such as Amazon Redshift, Google BigQuery, or Microsoft Azure Synapse Analytics. These tools are optimized for fast querying and can be integrated with other analytics tools.
+
+4] Cloud storage: If you need to store data for long-term archival purposes or want to make it accessible to multiple users, you can use cloud storage services like Amazon S3 or Google Cloud Storage. These services allow you to store large volumes of data and access it from anywhere with an internet connection.
+
+Once you have stored your data, you can use various analytics tools and techniques to analyze it. This could include data visualization tools like Tableau or Power BI, statistical analysis tools like R or Python, or machine learning frameworks like TensorFlow or PyTorch.
+
+
+
+3d data
+
+To process 3D data, you will typically need specialized software tools and programming languages. 
+Some popular 3D processing libraries and frameworks include OpenCV, Point Cloud Library (PCL), VTK, and MeshLab. 
+You may also need to use programming languages such as Python, C++, or MATLAB to write custom scripts or algorithms for your analysis.
+
+
+4D data
+
+To process 4D data, you will typically need specialized software tools and programming languages. 
+Some popular 4D processing libraries and frameworks include MATLAB, Python libraries such as NumPy and SciPy, and R packages such as ts and zoo.
+ You may also need to use programming languages such as Python, R, or MATLAB to write custom scripts or algorithms for your analysis.
+ Additionally, specialized hardware such as GPUs or high-performance computing clusters may be necessary for processing large volumes of 4D data efficiently.
+
+5D data
+
+To process 5D data, you will typically need specialized software tools and programming languages, as well as high-performance computing resources.
+ Some popular tools and frameworks for processing 5D data include MATLAB, Python libraries such as NumPy and SciPy, and R packages such as ts and zoo. 
+Custom scripts or algorithms may also be necessary for specific types of analysis
+. Additionally, specialized hardware such as GPUs or high-performance computing clusters may be required to process large volumes of 5D data efficiently.
